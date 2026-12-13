@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "rows": 9458,
+  "orders": 5400,
+  "total_sales": 26395955.15,
+  "total_profit": 5585103.11,
+  "note": "Source-of-truth totals BEFORE data-quality problems were injected."
+}

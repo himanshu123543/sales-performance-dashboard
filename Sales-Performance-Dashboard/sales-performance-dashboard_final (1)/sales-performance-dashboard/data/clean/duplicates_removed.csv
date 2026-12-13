@@ -1,0 +1,171 @@
+order_line_id,order_id,order_date,ship_date,customer_id,customer_name,segment,state,city,region,product_id,product_name,category,sub_category,unit_price,quantity,discount,sales,profit
+LN002445,ORD-2023-01395,2023-08-24,2023-08-26,CUST0428,Rajesh Jain,Consumer,Haryana,Faridabad,North,P014,Women Saree,Fashion,Womenswear,2499.0,1,0.05,2374.05,824.67
+LN003875,ORD-2023-02201,2023-11-23,2023-11-26,CUST0360,Sanjay Yadav,Corporate,Rajasthan,Jodhpur,west,P040,Cricket Bat,Sports & Fitness,Outdoor,2299.0,1,0.05,2184.05,574.75
+LN008813,ORD-2024-02492,2024-11-23,2024-11-30,CUST0309,Simran Bose,Consumer,Bihar,Gaya,East,P019,Mixer Grinder,Home & Kitchen,Appliances,3299.0,4,0.1,11876.4,2375.28
+LN001828,ORD-2023-01034,2023-06-27,2023-07-03,CUST0159,Pooja Patel,Corporate,Rajasthan,Jodhpur,West,P045,Water Bottle 1L,Sports & Fitness,Wearables,349.0,2,0.0,698.0,209.4
+LN004988,ORD-2024-00286,17-02-2024,2024-02-22,CUST0395,Ankit Agarwal,Consumer,Odisha,Cuttack,East,P025,Non-stick Pan,Home & Kitchen,Cookware,999.0,2,20.0,1598.4,159.84
+LN006549,ORD-2024-01193,24-06-2024,2024-07-01,CUST0489,Kavya Agarwal,Small Business,Delhi,New Delhi,North,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,2,0.1,718.2,255.36
+LN004958,ORD-2024-00269,2024-02-13,2024-02-18,CUST0591,Divya Das,Consumer,GUJARAT,Ahmedabad,West,P002,Samsung Galaxy M Phone,Electronics,Mobiles,17999.0,1,0.05,17099.05,1619.91
+LN003047,ORD-2023-01731,2023-10-07,2023-10-10,CUST0448,Anjali Yadav,Corporate,Tamil Nadu,Chennai,South,P025,Non-stick Pan,Home & Kitchen,COOKWARE,999.0,3,0.2,2397.6,239.76
+LN001367,ORD-2023-00764,16-05-2023,2023-05-18,CUST0419,Aditya Yadav,Consumer,Delhi,Dwarka,North,P039,Resistance Bands,Sports & Fitness,Gym,499.0,2,0.1,898.2,199.6
+LN000842,ORD-2023-00463,2023-03-26,2023-03-28,CUST0058,Meera Singh,Corporate,Chhattisgarh,Bilaspur,Central,P012,Men Formal Shirt,Fashion,Menswear,1299.0,1,0.15,,298.77
+LN008439,ORD-2024-02269,2024-11-03,2024-11-08,CUST0161,Divya Kumar,Consumer,Uttar Pradesh,Noida,,P004,boAt Rockerz Headphones,Electronics,Audio,1499.0,2,0.1,2698.2,119.92
+LN005720,ORD-2024-00699,2024-04-17,2024-04-19,CUST0554,Ankit Bose,Consumer,Telangana,Hyderabad,South,P027,Steel Lunch Box,Home & Kitchen,Cookware,599.0,1,0.05,569.05,137.77
+LN006812,ORD-2024-01345,15-07-2024,2024-07-22,CUST0231,Arjun Agarwal,Corporate,Madhya Pradesh,Bhopal,CENTRAL,P002,Samsung Galaxy M Phone,Electronics,Mobiles,17999.0,1,0.2,14399.2,-1079.94
+LN009156,ORD-2024-02699,2024-12-13,2024-12-15,CUST0084,Rajesh Singh,Corporate,Kerala,Thiruvananthapuram,South,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,2,0.05,758.1,295.26
+LN000615,ORD-2023-00335,2023-03-03,2023-03-08,CUST0059,Vikas Mehta,Consumer,Telangana,Warangal,South,P016,Running Shoes,Fashion,Footwear,2499.0,4,0.15,8496.6,2299.08
+LN007383,ORD-2024-01653,2024-08-26,2024-08-28,CUST0522,Priya Singh,Consumer,Rajasthan,Jaipur,,P045,Water Bottle 1L,Sports & Fitness,Wearables,349.0,2,0.05,663.1,174.5
+LN002690,ORD-2023-01529,2023-09-10,2023-09-14,CUST0041,Neha Iyer,Consumer,Gujarat,Ahmedabad,West,P005,JBL Bluetooth Speaker,Electronics,Audio,3499.0,2,0.15,5948.3,-69.98
+LN002161,ORD-2023-01230,2023-07-29,2023-08-05,CUST0212,Kavya Kumar,Consumer,Haryana,Gurugram,North,P040,Cricket Bat,Sports & Fitness,Outdoor,2299.0,2,0.0,4598.0,1379.4
+LN001149,ORD-2023-00645,2023-04-28,2023-05-05,CUST0515,Simran Iyer,Consumer,Telangana,Warangal,South,P031,Shampoo 650ml,Beauty & Personal Care,Haircare,449.0,1,0.1,404.1,143.68
+LN009316,ORD-2024-02788,2024-12-23,2024-12-26,CUST0363,Aarav Mishra,Consumer,Orissa,Cuttack,East,P031,Shampoo 650ml,Beauty & Personal Care,Haircare,449.0,2,0.1,808.2,287.36
+LN004351,ORD-2023-02470,2023-12-23,2023-12-27,CUST0448,Anjali Yadav,Corporate,Tamil Nadu,Chennai,South,P020,Electric Kettle,Home & Kitchen,Appliances,1199.0,1,0.0,1199.0,335.72
+LN006901,ORD-2024-01390,21-07-2024,2024-07-26,CUST0488,Vikas Sharma,Consumer,West Bengal,Howrah,East,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,1,0.2,319.2,87.78
+LN003150,ORD-2023-01795,2023-10-13,2023-10-17,CUST0388,Tanvi Singh,Consumer,Tamil Nadu,Chennai,South,P016,Running Shoes,Fashion,Footwear,2499.0,4,0.15,8496.6,2299.08
+LN008093,ORD-2024-02070,2024-10-16,2024-10-18,CUST0339,Nikhil Chopra,Consumer,Gujarat,Surat,West,P009,USB-C Cable,Electronics,Accessories,299.0,1,0.1,269.1,11.96
+LN002780,ORD-2023-01582,2023-09-17,2023-09-22,CUST0486,Meera Reddy,Consumer,Telangana,Warangal,South Zone,P019,Mixer Grinder,Home & Kitchen,Appliances,3299.0,4,0.0,13196.0,3694.88
+LN000799,ORD-2023-00440,2023-03-22,2023-03-27,CUST0553,Aarav Nair,Consumer,Telangana,Warangal,South,P026,Pressure Cooker 5L,Home & Kitchen,Cookware,1899.0,1,0.05,1804.05,436.77
+LN000703,ORD-2023-00390,2023-03-12,2023-03-18,CUST0034,Suresh Yadav,Consumer,Haryana,Faridabad,North Zone,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,1,0.0,399.0,167.58
+LN000381,ORD-2023-00212,2023-02-09,2023-02-14,CUST0095,Arjun Das,Consumer,Gujarat,Surat,West,P017,Casual Sneakers,Fashion,Footwear,1999.0,1,0.3,1399.3,159.92
+LN004422,ORD-2023-02511,2023-12-27,2024-01-02,CUST0445,Aditya Reddy,consumer,Odisha,Cuttack,East,P040,Cricket Bat,Sports & Fitness,Outdoor,2299.0,1,0.15,1954.15,344.85
+LN008140,ORD-2024-02097,2024-10-18,2024-10-25,CUST0261,Rohan Verma,Small Business,Uttar Pradesh,Noida,North,P004,boAt Rockerz Headphones,Electronics,Audio,1499.0,1,0.0,1499.0,209.86
+LN006885,ORD-2024-01383,2024-07-20,2024-07-23,CUST0485,Riya Singh,Consumer,Odisha,Bhubaneswar,East,P027,Steel Lunch Box,Home & Kitchen,Cookware,599.0,1,0.05,569.05,137.77
+LN001589,ORD-2023-00898,2023-06-04,2023-06-10,CUST0237,Suresh Singh,Corporate,Punjab,Amritsar,North,P034,Trimmer,Beauty & Personal Care,Grooming,1499.0,2,0.0,2998.0,1259.16
+LN002644,ORD-2023-01501,2023/09/07,2023-09-10,CUST0164,Sanjay Singh,Consumer,Odisha,Cuttack,East,P010,Men Cotton T-Shirt,Fashion,Menswear,599.0,2,0.1,1078.2,335.44
+LN007880,ORD-2024-01946,2024-10-04,2024-10-11,CUST0543,Simran Jain,Corporate,Maharashtra,Pune,West,P015,Women Leggings,Fashion,Womenswear,499.0,2,0.15,848.3,229.54
+LN002585,ORD-2023-01473,2023-09-04,2023-09-07,CUST0366,Meera Agarwal,Corporate,Chhattisgarh,Bilaspur,Central,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,1,0.0,399.0,167.58
+LN006300,ORD-2024-01044,03-06-2024,2024-06-05,CUST0525,Manish Kumar,CONSUMER,Maharashtra,Mumbai,West,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,3,0.0,1197.0,502.74
+LN006882,ORD-2024-01381,2024-07-20,2024-07-26,CUST0364,Rajesh Sharma,Small Business,Rajasthan,Jodhpur,West,P004,boAt Rockerz Headphones,Electronics,Audio,1499.0,4,0.15,5096.6,-59.96
+LN001185,ORD-2023-00666,2023-05-01,2023-05-07,CUST0137,Kavya Agarwal,Consumer,Chhattisgarh,Bilaspur,Central,P009,USB-C Cable,Electronics,Accessories,299.0,2,0.2,478.4,-35.88
+LN003717,ORD-2023-02112,2023-11-15,2023-11-20,CUST0095,Arjun Das,Consumer,Gujarat,Surat,West,P014,Women Saree,Fashion,Womenswear,2499.0,2,0.0,4998.0,1899.24
+LN008459,ORD-2024-02282,2024-11-03,2024-11-10,CUST0509,Anjali Agarwal,Corporate,Odisha,Cuttack,East,P044,Smart Watch,Sports & Fitness,Wearables,3999.0,2,0.1,7198.2,1599.6
+LN007017,ORD-2024-01455,29-07-2024,2024-07-31,CUST0125,Deepak Mishra,Consumer,Tamil Nadu,Coimbatore,South,P011,Men Slim Jeans,Fashion,Menswear,1799.0,1,0.15,1529.15,413.77
+LN008650,ORD-2024-02399,2024-11-14,2024-11-18,CUST0160,Aarav Bose,Consumer,Kerala,Kochi,South,P038,Dumbbell Set 10kg,Sports & Fitness,Gym,1999.0,1,0.15,1699.15,299.85
+LN002715,ORD-2023-01544,2023-09-12,2023-09-17,CUST0599,Rajesh Agarwal,Consumer,Haryana,Faridabad,North,P045,Water Bottle 1L,Sports & Fitness,Wearables,349.0,1,0.05,331.55,87.25
+LN000431,ORD-2023-00241,2023-02-14,2023-02-18,CUST0347,Rajesh Iyer,CONSUMER,Gujarat,Surat,West,P021,Air Fryer,Home & Kitchen,Appliances,5499.0,1,0.1,4949.1,989.82
+LN005104,ORD-2024-00347,2024-02-27,2024-03-01,CUST0268,Suresh Jain,Consumer,Telangana,Warangal,South,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,1,0.05,379.05,147.63
+LN004154,ORD-2023-02355,2023-12-10,2023-12-17,CUST0275,Ritu Das,Corporate,Odisha,Cuttack,East,P025,Non-stick Pan,Home & Kitchen,Cookware,999.0,3,0.3,2097.9,-59.94
+LN008110,ORD-2024-02080,2024-10-16,2024-10-23,CUST0575,Manish Jain,Consumer,Gujarat,Surat,West,P009,USB-C Cable,Electronics,Accessories,299.0,1,0.0,299.0,41.86
+LN002230,ORD-2023-01271,2023-08-05,2023-08-08,CUST0052,Anjali Agarwal,Consumer,Gujarat,Surat,West,P014,Women Saree,Fashion,Womenswear,2499.0,1,0.2,1999.2,449.82
+LN006529,ORD-2024-01181,23-06-2024,2024-06-30,CUST0046,,Small Business,Odisha,Bhubaneswar,East,P013,Women Kurti,Fashion,Womenswear,999.0,3,0.05,2847.15,989.01
+LN001158,ORD-2023-00651,2023-04-29,2023-05-04,CUST0124,Priya Gupta,Corporate,West Bengal,Howrah,East,P008,Power Bank 20000mAh,Electronics,Accessories,1799.0,4,0.0,7196.0,1007.44
+LN007731,ORD-2024-01856,23-09-2024,2024-09-30,CUST0286,Kavya Nair,Consumer,Gujarat,Ahmedabad,West,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,2,0.3,558.6,95.76
+LN008982,ORD-2024-02592,2024-12-03,2024-12-05,CUST0544,Isha Chopra,Consumer,Tamil Nadu,Chennai,South,P019,Mixer Grinder,Home & Kitchen,Appliances,3299.0,2,0.1,5938.2,1187.64
+LN002869,ORD-2023-01631,2023-09-25,2023-10-01,CUST0042,Ankit Chopra,Small Business,Uttar Pradesh,Ghaziabad,North,P040,Cricket Bat,Sports & Fitness,Outdoor,2299.0,1,0.15,1954.15,344.85
+LN003936,ORD-2023-02234,2023-11-28,2023-12-04,CUST0213,Sneha Mehta,Consumer,Madhya Pradesh,Bhopal,Central,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,2,0.15,678.3,215.46
+LN007634,ORD-2024-01798,2024-09-16,2024-09-23,CUST0320,Simran Yadav,Consumer,Madhya Pradesh,Indore,Central,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,2,0.0,798.0,335.16
+LN003166,ORD-2023-01802,2023-10-14,2023-10-18,CUST0446,Manish Iyer,consumer,CHHATTISGARH,Bilaspur,Central,P030,Moisturizer,BEAUTY & PERSONAL CARE,Skincare,399.0,3,,1077.3,383.04
+LN001962,ORD-2023-01113,2023-07-08,2023-07-15,CUST0571,Ankit Jain,Consumer,Odisha,Bhubaneswar,East,P022,Cotton Bedsheet,Home & Kitchen,Furnishing,899.0,2,0.0,1798.0,503.44
+LN006152,ORD-2024-00957,2024-05-23,2024-05-25,CUST0593,Ritu Das,Corporate,Gujarat,Surat,West,P014,Women Saree,Fashion,Womenswear,2499.0,2,0.2,3998.4,899.64
+LN002996,ORD-2023-01703,2023-10-04,2023-10-08,CUST0087,Riya Khan,Consumer,Telangana,Warangal,,P009,USB-C Cable,Electronics,accessories,299.0,2,0.0,598.0,83.72
+LN000611,ORD-2023-00333,2023-03-03,2023-03-10,CUST0400,Ankit Bose,Consumer,Madhya Pradesh,Indore,Central,P011,Men Slim Jeans,Fashion,Menswear,1799.0,1,0.1,1619.1,503.72
+LN004437,ORD-2023-02519,2023-12-29,2024-01-05,CUST0425,Varun Singh,Corporate,Madhya Pradesh,Bhopal,Central,P010,Men Cotton T-Shirt,Fashion,Menswear,599.0,1,0.3,419.3,47.92
+LN004648,ORD-2024-00100,2024-01-18,2024-01-20,CUST0410,Aditya Chopra,Consumer,Chhattisgarh,Bilaspur,Central,P031,Shampoo 650ml,Beauty & Personal Care,Haircare,449.0,2,0.0,898.0,377.16
+LN000461,ORD-2023-00257,17-02-2023,2023-02-21,CUST0480,Vivaan Verma,Consumer,Madhya Pradesh,Indore,Central,P006,Noise Earbuds,Electronics,Audio,1999.0,4,0.0,7996.0,1119.44
+LN001214,ORD-2023-00680,2023-05-03,2023-05-07,CUST0596,Aditya Jain,Consumer,Punjab,Amritsar,North,P040,Cricket Bat,Sports & Fitness,Outdoor,2299.0,2,0.0,4598.0,1379.4
+LN002529,ORD-2023-01438,2023-08-30,2023-09-06,CUST0374,Pooja Rao,Corporate,West Bengal,Howrah,East,P035,Perfume,Beauty & Personal Care,Grooming,999.0,1,0.0,999.0,419.58
+LN005851,ORD-2024-00772,2024-04-26,2024-04-30,CUST0368,Ankit Das,Small Business,Punjab,Ludhiana,North,P024,Cushion Covers,Home & Kitchen,Furnishing,499.0,1,0.3,349.3,-9.98
+LN005326,ORD-2024-00473,2024-03-17,2024-03-19,CUST0545,Pooja Mehta,Corporate,Odisha,Bhubaneswar,East,P009,USB-C Cable,Electronics,Accessories,299.0,2,0.0,598.0,83.72
+LN001783,ORD-2023-01007,2023-06-24,2023-06-27,CUST0294,Divya Agarwal,Consumer,Rajasthan,Jaipur,West,P026,Pressure Cooker 5L,Home & Kitchen,Cookware,1899.0,1,0.0,1899.0,531.72
+LN001307,ORD-2023-00731,2023-05-11,2023-05-13,CUST0275,Ritu Das,Corporate,Odisha,Cuttack,East,P040,Cricket Bat,Sports & Fitness,Outdoor,2299.0,2,0.2,3678.4,459.8
+LN006988,ORD-2024-01441,2024-07-27,2024-08-02,CUST0570,Sanjay Das,Consumer,Karnataka,Mysuru,South,P026,Pressure Cooker 5L,Home & Kitchen,Cookware,1899.0,2,0.05,3608.1,873.54
+LN008064,ORD-2024-02054,2024-10-14,2024-10-17,CUST0532,Ritu Agarwal,Corporate,Rajasthan,Jodhpur,West,P028,Face Wash,Beauty & Personal Care,Skincare,249.0,1,0.0,249.0,104.58
+LN000790,ORD-2023-00438,2023-03-21,2023-03-25,CUST0189,Aditya Nair,Consumer,Madhya Pradesh,Bhopal,Central,P040,Cricket Bat,Sports & Fitness,Outdoor,2299.0,1,0.1,2069.1,459.8
+LN000828,ORD-2023-00455,2023/03/25,2023-04-01,CUST0436,Amit Yadav,Consumer,Bihar,Patna,East,P021,Air Fryer,Home & Kitchen,Appliances,5499.0,2,0.3,7698.6,-219.96
+LN008694,ORD-2024-02424,2024-11-17,2024-11-24,CUST0233,Vikas Gupta,Consumer,Madhya Pradesh,Bhopal,Central,P031,Shampoo 650ml,Beauty & Personal Care,Haircare,449.0,1,0.3,314.3,53.88
+LN000949,ORD-2023-00521,2023-04-06,2023-04-12,CUST0395,Ankit Agarwal,Consumer,Odisha,Cuttack,East Zone,P021,Air Fryer,Home & Kitchen,Appliances,5499.0,2,0.05,10448.1,2529.54
+LN002184,ORD-2023-01244,2023-07-30,2023-08-06,CUST0584,Karan Patel,Consumer,Madhya Pradesh,Indore,Central,P023,Curtain Set,Home & Kitchen,Furnishing,1299.0,1,0.15,1104.15,168.87
+LN007892,ORD-2024-01955,2024-10-04,2024-10-10,CUST0441,Vikas Das,Corporate,Rajasthan,Jaipur,West,P043,Fitness Band,Sports & Fitness,Wearables,2499.0,1,0.0,2499.0,749.7
+LN001033,ORD-2023-00577,16 Apr 2023,2023-04-22,CUST0425,Varun Singh,corporate,Madhya Pradesh,Bhopal,central,P003,Realme Narzo Phone,Electronics,Mobiles,12999.0,1,0.05,12349.05,1169.91
+LN005262,ORD-2024-00433,2024-03-12,2024-03-14,CUST0241,Arjun Singh,Consumer,Haryana,Faridabad,North,P009,USB-C Cable,Electronics,Accessories,299.0,3,0.1,807.3,35.88
+LN004034,ORD-2023-02286,2023-12-03,2023-12-07,CUST0240,Meera Verma,Corporate,Gujarat,Ahmedabad,West,P016,Running Shoes,Fashion,Footwear,2499.0,2,0.0,4998.0,1899.24
+LN006544,ORD-2024-01189,2024-06-23,2024-06-26,CUST0087,Riya Khan,Consumer,Telangana,Warangal,South,P041,Football,Sports & Fitness,Outdoor,899.0,1,0.0,899.0,269.7
+LN000086,ORD-2023-00047,2023-01-08,2023-01-12,CUST0131,Manish Bose,Consumer,West Bengal,Howrah,East,P012,Men Formal Shirt,Fashion,Menswear,1299.0,2,0.15,2208.3,597.54
+LN001581,ORD-2023-00894,2023-06-04,2023-06-07,CUST0172,Riya Mehta,Small Business,Odisha,Bhubaneswar,East,P021,Air Fryer,Home & Kitchen,Appliances,5499.0,1,0.2,4399.2,439.92
+LN005685,ORD-2024-00677,2024-04-14,2024-04-18,CUST0492,Meera Singh,Corporate,Kerala,Thiruvananthapuram,south,P009,USB-C Cable,Electronics,Accessories,299.0,1,0.1,269.1,11.96
+LN006304,ORD-2024-01047,2024-06-03,2024-06-06,CUST0558,Priya Singh,Consumer,Maharashtra,Mumbai,West,P037,Yoga Mat,Sports & Fitness,Gym,699.0,4,0.0,2796.0,838.8
+LN001435,ORD-2023-00806,2023-05-24,2023-05-31,CUST0193,Priya Rao,Corporate,Rajasthan,Jaipur,West,P003,Realme Narzo Phone,Electronics,Mobiles,12999.0,1,0.05,12349.05,1169.91
+LN008354,ORD-2024-02219,2024-10-30,2024-11-03,CUST0084,Rajesh Singh,Corporate,Kerala,Thiruvananthapuram,South,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,1,0.1,359.1,127.68
+LN008604,ORD-2024-02371,2024-11-13,2024-11-18,CUST0584,Karan Patel,Consumer,Madhya Pradesh,Indore,Central,P007,Fast Charger 33W,Electronics,Accessories,799.0,1,0.05,759.05,71.91
+LN008381,ORD-2024-02234,2024-10-31,2024-11-04,CUST0268,Suresh Jain,Consumer,Telangana,Warangal,South,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,1,0.3,279.3,47.88
+LN008904,ORD-2024-02548,2024-11-28,2024-11-30,CUST0425,Varun Singh,Corporate,Madhya Pradesh,Bhopal,Central,P002,Samsung Galaxy M Phone,Electronics,Mobiles,17999.0,1,0.0,17999.0,2519.86
+LN001748,ORD-2023-00989,2023-06-20,2023-06-23,CUST0261,Rohan Verma,small business,Uttar Pradesh,Noida,North,P013,Women Kurti,Fashion,Womenswear,999.0,1,0.0,999.0,379.62
+LN004610,ORD-2024-00080,2024-01-15,2024-01-21,CUST0282,Manish Kumar,small business,Chhattisgarh,Bilaspur,Central,P009,USB-C Cable,Electronics,Accessories,299.0,1,0.1,269.1,11.96
+LN000502,ORD-2023-00277,2023-02-22,2023-02-25,CUST0318,Meera Joshi,Small Business,Delhi,New Delhi,North,P014,Women Saree,Fashion,Womenswear,2499.0,1,0.0,2499.0,949.62
+LN003721,ORD-2023-02114,2023-11-15,2023-11-17,CUST0139,Rahul Rao,Corporate,Rajasthan,Jodhpur,West,P010,Men Cotton T-Shirt,Fashion,Menswear,599.0,4,0.0,2396.0,910.48
+LN006918,ORD-2024-01398,2024-07-21,2024-07-28,CUST0237,Suresh Singh,Corporate,Punjab,Amritsar,North,P033,Hair Dryer,Beauty & Personal Care,Haircare,1299.0,2,0.1,2338.2,831.36
+LN004085,ORD-2023-02318,2023/12/07,2023-12-12,CUST0390,Neha Mishra,Small Business,Kerala,Kochi,South,P023,Curtain Set,Home & Kitchen,Furnishing,1299.0,1,0.0,1299.0,363.72
+LN004080,ORD-2023-02314,2023-12-07,2023-12-13,CUST0485,Riya Singh,Consumer,Orissa,Bhubaneswar,East,P032,Hair Oil,Beauty & Personal Care,Haircare,299.0,2,0.1,538.2,191.36
+LN004631,ORD-2024-00090,2024-01-16,2024-01-20,CUST0248,Nikhil Chopra,Corporate,Rajasthan,Jodhpur,West,P034,Trimmer,Beauty & Personal Care,Grooming,1499.0,1,0.2,1199.2,329.78
+LN004941,ORD-2024-00261,2024/02/12,2024-02-15,CUST0556,Pooja Singh,Consumer,Haryana,Gurugram,North Zone,P024,Cushion Covers,Home & Kitchen,Furnishing,499.0,1,0.0,499.0,139.72
+LN003113,ORD-2023-01772,2023-10-11,2023-10-17,CUST0528,Ankit Joshi,Consumer,Kerala,Thiruvananthapuram,South,P014,Women Saree,Fashion,Womenswear,2499.0,1,0.0,2499.0,949.62
+LN000895,ORD-2023-00491,2023-04-01,2023-04-06,CUST0564,Rajesh Sharma,Small Business,Bihar,Gaya,East,P004,boAt Rockerz Headphones,Electronics,Audio,1499.0,3,0.2,,-269.82
+LN007490,ORD-2024-01714,2024-09-05,2024-09-10,CUST0011,Karan Agarwal,Corporate,Kerala,Kochi,South,P016,Running Shoes,Fashion,Footwear,2499.0,-2,0.1,4498.2,1399.44
+LN004401,ORD-2023-02499,2023-12-26,2023-12-28,CUST0247,Ankit Mehta,Consumer,Maharashtra,Mumbai,West,P041,Football,Sports & Fitness,Outdoor,899.0,1,0.0,899.0,269.7
+LN001577,ORD-2023-00892,2023-06-03,2023-06-06,CUST0095,Arjun Das,consumer,Gujarat,Surat,West,P015,Women Leggings,Fashion,Womenswear,499.0,3,0.1,1347.3,419.16
+LN000574,ORD-2023-00316,2023-02-28,2023-03-07,CUST0138,Divya Reddy,Consumer,Kerala,Kochi,South,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,4,0.1,1436.4,510.72
+LN006703,ORD-2024-01280,2024-07-07,2024-07-09,CUST0261,Rohan Verma,Small Business,Uttar Pradesh,Noida,North,P009,USB-C Cable,Electronics,Accessories,299.0,4,0.05,1136.2,107.64
+LN008355,ORD-2024-02219,2024-10-30,2024-11-03,CUST0084,Rajesh Singh,Corporate,Kerala,Thiruvananthapuram,South,P031,Shampoo 650ml,Beauty & Personal Care,Haircare,449.0,1,0.1,404.1,143.68
+LN004119,ORD-2023-02335,2023-12-09,2023-12-14,CUST0230,Sneha Gupta,Corporate,Odisha,Bhubaneswar,East,P026,Pressure Cooker 5L,Home & Kitchen,Cookware,1899.0,1,0.0,1899.0,531.72
+LN009011,ORD-2024-02611,2024-12-05,2024-12-10,CUST0017,Sanjay Patel,Consumer,Uttar Pradesh,Lucknow,North,P025,Non-stick Pan,Home & Kitchen,Cookware,999.0,3,0.0,2997.0,839.16
+LN005917,ORD-2024-00808,2024-05-02,2024-05-04,CUST0525,Manish Kumar,Consumer,Maharashtra,Mumbai,West,P032,Hair Oil,Beauty & Personal Care,Haircare,299.0,1,0.05,284.05,110.63
+LN004316,ORD-2023-02445,2023-12-20,2023-12-22,CUST0255,Divya Iyer,Consumer,Kerala,Thiruvananthapuram,South,P025,Non-stick Pan,Home & Kitchen,Cookware,999.0,2,0.0,1998.0,559.44
+LN007421,ORD-2024-01676,2024-08-30,2024-09-02,CUST0046,Vikas Patel,Small Business,Odisha,Bhubaneswar,east,P026,Pressure Cooker 5L,Home & Kitchen,Cookware,1899.0,2,0.0,3798.0,1063.44
+LN003475,ORD-2023-01972,2023-10-31,2023-11-03,CUST0288,Amit Patel,Consumer,Chhattisgarh,Bilaspur,Central,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,4,0.0,1596.0,670.32
+LN003217,ORD-2023-01827,2023-10-16,2023-10-21,CUST0486,Meera Reddy,Consumer,Telangana,Warangal,South,P025,Non-stick Pan,Home & Kitchen,Cookware,999.0,2,0.0,1998.0,559.44
+LN006734,ORD-2024-01297,2024/07/09,2024-07-14,CUST0222,Neha Das,Small Business,Gujarat,Ahmedabad,West,P033,Hair Dryer,Beauty & Personal Care,Haircare,1299.0,1,0.2,1039.2,285.78
+LN000339,ORD-2023-00191,06-02-2023,2023-02-13,CUST0025,Neha Jain,Consumer,Haryana,Gurugram,North,P035,Perfume,Beauty & Personal Care,Grooming,999.0,1,0.1,899.1,319.68
+LN005641,ORD-2024-00652,2024-04-10,2024-04-16,CUST0131,Manish Bose,Consumer,West Bengal,Howrah,East,P045,Water Bottle 1L,Sports & Fitness,Wearables,349.0,2,0.3,488.6,0.0
+LN001524,ORD-2023-00860,2023-05-30,2023-06-01,CUST0213,Sneha Mehta,Consumer,Madhya Pradesh,Bhopal,Central,P045,Water Bottle 1L,Sports & Fitness,Wearables,349.0,2,0.15,593.3,104.7
+LN004010,ORD-2023-02272,2023-12-01,2023-12-04,CUST0175,Arjun Kumar,Consumer,Tamil Nadu,Chennai,South,P012,Men Formal Shirt,Fashion,Menswear,1299.0,3,0.0,3897.0,1480.86
+LN005279,ORD-2024-00443,2024-03-13,2024-03-15,CUST0301,Vivaan Kumar,Consumer,Tamil Nadu,Chennai,South,P033,Hair Dryer,Beauty & Personal Care,Haircare,1299.0,1,0.3,,155.88
+LN000897,ORD-2023-00491,2023-04-01,2023-04-06,CUST0564,Rajesh Sharma,Small Business,Bihar,Gaya,East,P011,Men Slim Jeans,Fashion,Menswear,1799.0,1,0.2,1439.2,323.82
+LN004420,ORD-2023-02510,2023-12-27,2023-12-30,CUST0365,Aditya Das,Consumer,Tamil Nadu,Chennai,South,P043,Fitness Band,Sports & Fitness,Wearables,2499.0,1,0.15,2124.15,374.85
+LN006410,ORD-2024-01115,2024-06-12,2024-06-17,CUST0556,Pooja Singh,Consumer,Haryana,Gurugram,North,P015,Women Leggings,Fashion,Womenswear,499.0,1,0.0,499.0,189.62
+LN003034,ORD-2023-01722,2023-10-06,2023-10-13,CUST0347,Rajesh Iyer,Consumer,Gujarat,Surat,West,P037,Yoga Mat,Sports & Fitness,Gym,699.0,4,0.05,2656.2,699.0
+LN000379,ORD-2023-00211,2023-02-09,2023-02-11,CUST0222,Neha Das,Small Business,Gujarat,Ahmedabad,West,P026,Pressure Cooker 5L,Home & Kitchen,Cookware,1899.0,1,0.0,1899.0,531.72
+LN004309,ORD-2023-02439,2023-12-19,2023-12-24,CUST0055,Rohan Verma,Consumer,Maharashtra,Pune,West,P045,Water Bottle 1L,Sports & Fitness,Wearables,349.0,1,0.05,331.55,87.25
+LN000258,ORD-2023-00146,2023-01-27,2023-02-01,CUST0133,Amit Sharma,Consumer,Karnataka,Mysuru,South,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,1,0.05,379.05,147.63
+LN004378,ORD-2023-02488,2023-12-25,2023-12-27,CUST0266,Amit Rao,Consumer,Delhi,New Delhi,North,P003,Realme Narzo Phone,Electronics,Mobiles,12999.0,1,0.05,12349.05,1169.91
+LN004291,ORD-2023-02431,2023-12-18,2023-12-25,CUST0589,Neha Sharma,Consumer,Rajasthan,Jaipur,West,P010,Men Cotton T-Shirt,Fashion,Menswear,599.0,1,0.2,479.2,107.82
+LN005022,ORD-2024-00306,20 Feb 2024,2024-02-22,CUST0448,Anjali Yadav,Corporate,Tamil Nadu,Chennai,South,P040,Cricket Bat,Sports & Fitness,Outdoor,2299.0,4,0.1,8276.4,1839.2
+LN000909,ORD-2023-00499,2023-04-02,2023-04-06,CUST0001,Sneha Rao,Corporate,Telangana,Hyderabad,South,P016,Running Shoes,Fashion,Footwear,2499.0,1,0.0,2499.0,949.62
+LN008436,ORD-2024-02267,2024-11-02,2024-11-09,CUST0543,Simran Jain,Corporate,Maharashtra,Pune,West,P019,Mixer Grinder,Home & Kitchen,Appliances,3299.0,1,0.0,3299.0,923.72
+LN005878,ORD-2024-00788,2024-04-28,2024-05-02,CUST0261,Rohan Verma,Small Business,Uttar Pradesh,Noida,North,P043,Fitness Band,Sports & Fitness,Wearables,2499.0,2,0.1,4498.2,999.6
+LN005295,ORD-2024-00454,2024-03-14,2024-03-18,CUST0052,Anjali Agarwal,Consumer,Gujarat,Surat,West,P016,Running Shoes,Fashion,Footwear,2499.0,3,0.0,7497.0,2848.86
+LN000272,ORD-2023-00153,2023-01-28,2023-01-30,CUST0283,Sneha Nair,Small Business,Haryana,Faridabad,North,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,1,0.05,379.05,147.63
+LN005661,ORD-2024-00664,2024-04-12,2024-04-18,CUST0318,Meera Joshi,Small Business,Delhi,New Delhi,North,P022,Cotton Bedsheet,Home & Kitchen,Furnishing,899.0,1,0.3,629.3,-17.98
+LN003637,ORD-2023-02065,2023-11-10,2023-11-12,CUST0568,Meera Rao,Consumer,Madhya Pradesh,Indore,Central,P016,Running Shoes,Fashion,Footwear,2499.0,3,0.1,6747.3,2099.16
+LN004312,ORD-2023-02442,2023-12-19,2023-12-26,CUST0103,Kavya Reddy,Consumer,Telangana,Hyderabad,South,P014,Women Saree,Fashion,Womenswear,2499.0,1,0.05,2374.05,824.67
+LN002026,ORD-2023-01145,2023-07-14,2023-07-19,CUST0350,Arjun Joshi,Small Business,Karnataka,Mysuru,South,P034,Trimmer,Beauty & Personal Care,Grooming,1499.0,2,0.2,2398.4,659.56
+LN003763,ORD-2023-02139,2023-11-18,2023-11-21,CUST0114,Rajesh Das,Consumer,Tamil Nadu,Coimbatore,South,P006,Noise Earbuds,Electronics,Audio,1999.0,2,0.2,3198.4,-239.88
+LN000993,ORD-2023-00552,2023-04-13,2023-04-18,CUST0109,Vivaan Verma,Consumer,Gujarat,Surat,West,P013,Women Kurti,Fashion,Womenswear,999.0,4,0.2,3196.8,719.28
+LN004479,ORD-2024-00005,2024-01-01,2024-01-06,CUST0266,Amit Rao,Consumer,Delhi,New Delhi,North,P025,Non-stick Pan,Home & Kitchen,Cookware,999.0,4,0.1,3596.4,719.28
+LN001369,ORD-2023-00766,2023-05-16,2023-05-21,CUST0381,Karan Mishra,Consumer,Gujarat,Ahmedabad,West,P015,Women Leggings,Fashion,Womenswear,499.0,2,0.0,998.0,379.24
+LN000831,ORD-2023-00456,2023-03-25,2023-03-27,CUST0272,Tanvi Mehta,Consumer,Haryana,Faridabad,North,P043,Fitness Band,Sports & Fitness,Wearables,2499.0,2,0.0,4998.0,1499.4
+LN007140,ORD-2024-01521,2024-08-09,2024-08-12,CUST0571,Ankit Jain,Consumer,Orissa,Bhubaneswar,East,P033,Hair Dryer,Beauty & Personal Care,Haircare,1299.0,2,0.1,2338.2,831.36
+LN008449,ORD-2024-02275,2024-11-03,2024-11-08,CUST0305,Divya Yadav,Consumer,Tamil Nadu,Coimbatore,South,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,1,0.15,339.15,107.73
+LN001964,ORD-2023-01113,08-07-2023,2023-07-15,CUST0571,Ankit Jain,Consumer,Odisha,Bhubaneswar,East,P016,Running Shoes,Fashion,Footwear,2499.0,1,0.15,2124.15,574.77
+LN007461,ORD-2024-01700,2024-09-02,2024-09-08,CUST0147,Ankit Rao,CONSUMER,West Bengal,Kolkata,East,P001,Redmi Note Smartphone,Electronics,Mobiles,14999.0,1,0.1,13499.1,599.96
+LN002620,ORD-2023-01489,2023-09-06,2023-09-08,CUST0243,Anjali Joshi,Consumer,Uttar Pradesh,Lucknow,North Zone,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,2,0.05,758.1,295.26
+LN009004,ORD-2024-02605,2024-12-04,2024-12-11,CUST0410,Aditya Chopra,Consumer,Chhattisgarh,Bilaspur,Central,P044,Smart Watch,Sports & Fitness,Wearables,3999.0,2,0.0,7998.0,2399.4
+LN003926,ORD-2023-02227,2023-11-27,2023-12-01,CUST0418,Simran Verma,Small Business,Chhattisgarh,Bilaspur,Central,P037,Yoga Mat,Sports & Fitness,Gym,699.0,1,0.15,594.15,104.85
+LN006160,ORD-2024-00962,2024-05-24,2024-05-31,CUST0574,Neha Rao,Consumer,Chhattisgarh,Raipur,Central,P043,Fitness Band,Sports & Fitness,Wearables,2499.0,1,0.3,1749.3,0.0
+LN004229,ORD-2023-02395,2023-12-15,2023-12-20,CUST0513,Tanvi Rao,Corporate,Delhi,Dwarka,North,P009,USB-C Cable,Electronics,Accessories,299.0,1,0.15,254.15,-2.99
+LN003336,ORD-2023-01894,2023-10-23,2023-10-30,CUST0266,Amit Rao,Consumer,Delhi,New Delhi,North,P016,Running Shoes,Fashion,Footwear,2499.0,3,0.15,6372.45,1724.31
+LN009112,ORD-2024-02674,2024-12-11,2024-12-18,CUST0312,Arjun Agarwal,Consumer,Maharashtra,Pune,West,P026,Pressure Cooker 5L,Home & Kitchen,Cookware,1899.0,1,0.1,1709.1,341.82
+LN006685,ORD-2024-01271,2024-07-05,2024-07-07,CUST0054,Sneha Sharma,Corporate,Rajasthan,Jaipur,West,P005,JBL Bluetooth Speaker,Electronics,Audio,3499.0,1,0.0,3499.0,489.86
+LN001529,ORD-2023-00864,2023-05-30,2023-06-03,CUST0550,Suresh Das,corporate,West Bengal,Howrah,East,P004,boAt Rockerz Headphones,Electronics,Audio,1499.0,2,0.0,2998.0,419.72
+LN007928,ORD-2024-01977,2024-10-07,2024-10-12,CUST0499,Anjali Reddy,Small Business,Madhya Pradesh,Bhopal,Central,P025,Non-stick Pan,home & kitchen,Cookware,999.0,1,0.15,849.15,129.87
+LN008655,ORD-2024-02404,15-11-2024,2024-11-22,CUST0532,Ritu Agarwal,Corporate,Rajasthan,Jodhpur,West,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,1,0.1,359.1,127.68
+LN007521,ORD-2024-01732,2024-09-08,2024-09-14,CUST0083,Tanvi Joshi,small business,Gujarat,Surat,West,P042,Badminton Racket,Sports & Fitness,Outdoor,1199.0,2,0.0,2398.0,719.4
+LN000447,ORD-2023-00250,2023-02-15,2023-02-20,CUST0294,Divya Agarwal,Consumer,Rajasthan,Jaipur,West,P002,Samsung Galaxy M Phone,Electronics,Mobiles,17999.0,1,0.1,16199.1,719.96
+LN006834,ORD-2024-01355,2024-07-16,2024-07-21,CUST0400,Ankit Bose,Consumer,madhya pradesh,Indore,Central,P028,Face Wash,BEAUTY & PERSONAL CARE,Skincare,249.0,1,0.05,236.55,92.13
+LN000215,ORD-2023-00120,2023-01-24,2023-01-31,CUST0339,Nikhil Chopra,Consumer,Gujarat,Surat,West,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0,2,0.05,758.1,295.26
+LN000341,ORD-2023-00192,2023-02-06,2023-02-08,CUST0101,Neha Bose,Consumer,Bihar,Patna,East,P019,Mixer Grinder,Home & Kitchen,Appliances,3299.0,1,0.05,3134.05,758.77
+LN008257,ORD-2024-02162,2024-10-24,2024-10-27,CUST0595,Amit Iyer,Small Business,Gujarat,Surat,West,P013,Women Kurti,Fashion,Womenswear,999.0,1,0.2,799.2,179.82
+LN000680,ORD-2023-00373,2023-03-10,2023-03-14,CUST0352,Sneha Jain,Corporate,CHHATTISGARH,Raipur,Central,P040,Cricket Bat,Sports & Fitness,Outdoor,2299.0,1,0.1,2069.1,459.8
+LN008323,ORD-2024-02202,2024-10-29,2024-11-01,CUST0073,Nikhil Rao,Small Business,Gujarat,Surat,West,P019,Mixer Grinder,Home & Kitchen,Appliances,3299.0,1,0.05,3134.05,758.77
+LN007929,ORD-2024-01977,2024-10-07,2024-10-12,CUST0499,Anjali Reddy,Small Business,Madhya Pradesh,Bhopal,Central,P031,Shampoo 650ml,Beauty & Personal Care,Haircare,449.0,1,0.1,404.1,143.68
+LN001387,ORD-2023-00779,2023-05-18,2023-05-22,CUST0321,Arjun Singh,Consumer,Gujarat,Surat,West,P007,Fast Charger 33W,Electronics,Accessories,799.0,1,0.0,799.0,111.86
+LN003451,ORD-2023-01956,2023-10-29,2023-11-01,CUST0187,Kavya Gupta,Consumer,Madhya Pradesh,Bhopal,Central,P013,Women Kurti,Fashion,Womenswear,999.0,3,0.0,2997.0,1138.86

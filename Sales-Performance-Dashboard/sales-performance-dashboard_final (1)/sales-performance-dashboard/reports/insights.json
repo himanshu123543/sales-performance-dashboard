@@ -1,0 +1,106 @@
+{
+  "top_region": "South",
+  "top_region_share_pct": 25.2,
+  "bottom_region": "Central",
+  "bottom_region_share_pct": 15.3,
+  "top_category": "Electronics",
+  "top_category_sales": 7687361.85,
+  "top_category_share_pct": 29.1,
+  "best_margin_category": "Beauty & Personal Care",
+  "best_margin_pct": 37.3,
+  "worst_margin_category": "Electronics",
+  "worst_margin_pct": 6.8,
+  "best_month": "2024-10",
+  "best_month_sales": 1621719.15,
+  "weakest_month": "2023-04",
+  "weakest_month_sales": 720153.65,
+  "oct_nov_share_pct": 22.1,
+  "top_product": "Fitness Band",
+  "top_product_sales": 2514493.8,
+  "top10_share_pct": 60.9,
+  "margin_no_discount_pct": 27.4,
+  "margin_above20_pct": -3.3,
+  "electronics_margin_above20_pct": -22.9,
+  "electronics_margin_no_discount_pct": 14.0,
+  "lines_above20_pct": 4.7,
+  "loss_making_lines_pct": 4.7,
+  "category_yoy_pct": {
+    "Beauty & Personal Care": 17.7,
+    "Electronics": 11.1,
+    "Fashion": -6.6,
+    "Home & Kitchen": 22.5,
+    "Sports & Fitness": 4.3
+  },
+  "top10_products": {
+    "Fitness Band": 2514493.8,
+    "Samsung Galaxy M Phone": 2242675.4,
+    "Redmi Note Smartphone": 1820128.65,
+    "Cricket Bat": 1766666.55,
+    "Running Shoes": 1415058.75,
+    "Smart Watch": 1367857.95,
+    "Realme Narzo Phone": 1324598.1,
+    "Pressure Cooker 5L": 1291984.65,
+    "Air Fryer": 1219953.15,
+    "Women Saree": 1094811.9
+  },
+  "region_sales": {
+    "South": 6644543.0,
+    "North": 6055991.45,
+    "West": 4945160.6,
+    "East": 4692465.55,
+    "Central": 4041312.35
+  },
+  "category_table": {
+    "Electronics": {
+      "sales": 7687361.85,
+      "profit": 523241.93,
+      "margin_pct": 6.81
+    },
+    "Sports & Fitness": {
+      "sales": 7215383.95,
+      "profit": 1722311.05,
+      "margin_pct": 23.87
+    },
+    "Home & Kitchen": {
+      "sales": 4692054.45,
+      "profit": 1016827.41,
+      "margin_pct": 21.67
+    },
+    "Fashion": {
+      "sales": 4509422.95,
+      "profit": 1472974.27,
+      "margin_pct": 32.66
+    },
+    "Beauty & Personal Care": {
+      "sales": 2275249.75,
+      "profit": 848291.99,
+      "margin_pct": 37.28
+    }
+  },
+  "discount_table": {
+    "No discount": {
+      "lines": 3301,
+      "sales": 10061381.0,
+      "profit": 2760195.7,
+      "margin_pct": 27.43
+    },
+    "Up to 10%": {
+      "lines": 3784,
+      "sales": 10384202.45,
+      "profit": 2225395.49,
+      "margin_pct": 21.43
+    },
+    "11% to 20%": {
+      "lines": 1925,
+      "sales": 5016716.6,
+      "profit": 628305.54,
+      "margin_pct": 12.52
+    },
+    "Above 20%": {
+      "lines": 444,
+      "sales": 917172.9,
+      "profit": -30250.08,
+      "margin_pct": -3.3
+    }
+  }
+}

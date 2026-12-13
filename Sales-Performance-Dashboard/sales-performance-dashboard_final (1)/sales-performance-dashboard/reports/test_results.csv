@@ -1,0 +1,28 @@
+test_id,test_case,status,detail
+T01,Raw file has duplicate rows,PASS,170 duplicates in raw
+T02,Raw file has missing values,PASS,
+T03,Raw file has negative amounts,PASS,
+T04,Raw file has non-ISO / invalid dates,PASS,
+T05,No duplicate order_line_id in fact,PASS,
+T06,No fully duplicate rows in clean file,PASS,
+T07,No missing required fields,PASS,
+T08,Sales > 0 and quantity > 0 (no negative amounts),PASS,
+T09,Discount between 0 and 1,PASS,
+T10,Order dates inside 2023-01-01..2024-12-31,PASS,
+T11,Ship date never before order date,PASS,
+T12,Region values are the 5 allowed values,PASS,"['Central', 'East', 'North', 'South', 'West']"
+T13,sales = unit_price*quantity*(1-discount) (tolerance 0.02),PASS,
+T14,Every fact row has a matching date dim,PASS,
+T15,Every fact row has a matching customer dim,PASS,
+T16,Every fact row has a matching product dim,PASS,
+T17,Every fact row has a matching location dim,PASS,
+T18,SQLite foreign-key check finds no violations,PASS,
+T19,Python total sales == SQL total sales,PASS,"python 26,379,472.95 | sql 26,379,472.95"
+T20,Row count: clean file == fact table,PASS,
+T21,Total sales within 0.1% of source,PASS,deviation 0.0624%
+T22,KPI file total equals clean total,PASS,
+T23,Top 10 products identical in Python and SQL,PASS,
+T24,Monthly trend identical in Python and SQL (24 months),PASS,
+T25,Region slicer: sum of regions == total,PASS,
+T26,At least 5 KPIs saved in kpis.json,PASS,12 KPIs
+T27,Data-quality log exists and no row silently lost,PASS,raw - duplicates - rejected = clean

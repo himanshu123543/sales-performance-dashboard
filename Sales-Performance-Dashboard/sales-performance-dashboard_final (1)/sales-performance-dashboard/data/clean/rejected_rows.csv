@@ -1,0 +1,5 @@
+order_line_id,order_id,order_date,ship_date,customer_id,customer_name,segment,state,city,region,product_id,product_name,category,sub_category,unit_price,quantity,discount,sales,profit,reject_reason,order_date_p
+LN006524,ORD-2024-01179,2023-02-30,2024-06-25,CUST0288,Amit Patel,Consumer,Chhattisgarh,Bilaspur,Central,P016,Running Shoes,Fashion,Footwear,2499.0,1,0.1,2249.1,699.72,unrecoverable order_date,
+LN001765,ORD-2023-00998,2023-02-30,2023-06-28,CUST0321,Arjun Singh,Consumer,Gujarat,Surat,West,P001,Redmi Note Smartphone,Electronics,Mobiles,14999.0,1,0.1,13499.1,599.96,unrecoverable order_date,
+LN000054,ORD-2023-00028,2023-02-30,2023-01-07,CUST0242,Tanvi Verma,Small Business,Rajasthan,Jaipur,West,P009,USB-C Cable,Electronics,Accessories,299.0,1,0.05,284.05,26.91,unrecoverable order_date,
+LN008214,ORD-2024-02139,2023-02-30,2024-10-27,CUST0374,Pooja Rao,Corporate,West Bengal,Howrah,East,P025,Non-stick Pan,Home & Kitchen,Cookware,999.0,1,0.15,849.15,129.87,unrecoverable order_date,

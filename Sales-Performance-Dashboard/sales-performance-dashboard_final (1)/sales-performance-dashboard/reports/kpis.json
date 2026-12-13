@@ -1,0 +1,14 @@
+{
+  "total_sales": 26379472.95,
+  "total_profit": 5583646.65,
+  "profit_margin_pct": 21.17,
+  "total_orders": 5396,
+  "order_lines": 9454,
+  "average_order_value": 4888.71,
+  "units_sold": 16123,
+  "unique_customers": 578,
+  "sales_2023": 12661055.1,
+  "sales_2024": 13718417.85,
+  "yoy_growth_pct_2024_vs_2023": 8.35,
+  "average_discount_pct": 7.86
+}

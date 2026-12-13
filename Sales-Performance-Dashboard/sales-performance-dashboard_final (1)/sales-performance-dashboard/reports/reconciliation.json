@@ -1,0 +1,10 @@
+{
+  "source_total_sales": 26395955.15,
+  "python_clean_total_sales": 26379472.95,
+  "sql_total_sales": 26379472.95,
+  "python_vs_source_diff": -16482.2,
+  "python_vs_source_diff_pct": 0.0624,
+  "python_vs_sql_diff": 0.0,
+  "tolerance_pct": 0.1,
+  "within_tolerance": true
+}

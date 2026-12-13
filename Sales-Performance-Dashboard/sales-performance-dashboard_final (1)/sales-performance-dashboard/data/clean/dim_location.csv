@@ -1,0 +1,34 @@
+location_key,state,city,region
+1,Bihar,Gaya,East
+2,Bihar,Patna,East
+3,Chhattisgarh,Bilaspur,Central
+4,Chhattisgarh,Raipur,Central
+5,Delhi,Dwarka,North
+6,Delhi,New Delhi,North
+7,Gujarat,Ahmedabad,West
+8,Gujarat,Surat,West
+9,Haryana,Faridabad,North
+10,Haryana,Gurugram,North
+11,Karnataka,Bengaluru,South
+12,Karnataka,Mysuru,South
+13,Kerala,Kochi,South
+14,Kerala,Thiruvananthapuram,South
+15,Madhya Pradesh,Bhopal,Central
+16,Madhya Pradesh,Indore,Central
+17,Maharashtra,Mumbai,West
+18,Maharashtra,Pune,West
+19,Odisha,Bhubaneswar,East
+20,Odisha,Cuttack,East
+21,Punjab,Amritsar,North
+22,Punjab,Ludhiana,North
+23,Rajasthan,Jaipur,West
+24,Rajasthan,Jodhpur,West
+25,Tamil Nadu,Chennai,South
+26,Tamil Nadu,Coimbatore,South
+27,Telangana,Hyderabad,South
+28,Telangana,Warangal,South
+29,Uttar Pradesh,Ghaziabad,North
+30,Uttar Pradesh,Lucknow,North
+31,Uttar Pradesh,Noida,North
+32,West Bengal,Howrah,East
+33,West Bengal,Kolkata,East

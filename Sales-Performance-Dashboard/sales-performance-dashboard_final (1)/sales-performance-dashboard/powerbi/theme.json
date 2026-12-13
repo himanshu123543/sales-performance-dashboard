@@ -1,0 +1,17 @@
+{
+  "name": "Sales Dashboard Theme",
+  "dataColors": [
+    "#1F4E79",
+    "#2E8B57",
+    "#E67E22",
+    "#8E44AD",
+    "#C0392B",
+    "#7F8C8D"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#222222",
+  "tableAccent": "#1F4E79",
+  "good": "#2E8B57",
+  "bad": "#C0392B",
+  "neutral": "#E67E22"
+}

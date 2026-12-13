@@ -1,0 +1,35 @@
+table,column,type,description,example_or_rule
+sales_raw / sales_clean,order_line_id,text,Unique id of one product line in an order,LN000123 (primary key)
+sales_raw / sales_clean,order_id,text,Order number; one order can have 1-4 lines,ORD-2024-00313
+sales_raw / sales_clean,order_date,date,Date the order was placed,2024-02-21; must be 2023-01-01..2024-12-31
+sales_raw / sales_clean,ship_date,date,Date the order was shipped (optional),"Must be >= order_date, else blank"
+sales_raw / sales_clean,customer_id,text,Customer code,CUST0539
+sales_raw / sales_clean,customer_name,text,Customer full name,Nikhil Mehta
+sales_raw / sales_clean,segment,text,Customer type,Consumer / Corporate / Small Business
+sales_raw / sales_clean,state,text,Indian state of delivery,Gujarat
+sales_raw / sales_clean,city,text,City of delivery,Ahmedabad
+sales_raw / sales_clean,region,text,Sales region derived from state,North / South / East / West / Central
+sales_raw / sales_clean,product_id,text,Product code,P002
+sales_raw / sales_clean,product_name,text,Product name,Samsung Galaxy M Phone
+sales_raw / sales_clean,category,text,Product category (5 values),Electronics
+sales_raw / sales_clean,sub_category,text,Product sub-category (15 values),Mobiles
+sales_raw / sales_clean,unit_price,decimal,List price of one unit in Rs,17999.00; must be > 0
+sales_raw / sales_clean,quantity,integer,Units sold on the line,1..4; must be > 0
+sales_raw / sales_clean,discount,decimal,Discount as a fraction,0.15 = 15%; must be 0..1
+sales_raw / sales_clean,sales,decimal,Line revenue in Rs,unit_price x quantity x (1 - discount); must be > 0
+sales_raw / sales_clean,profit,decimal,Line profit in Rs (negative = loss),-179.99 allowed
+sales_clean (added),year / quarter / month / month_name / year_month,int/text,Date parts derived from order_date,2024 / 1 / 2 / Feb / 2024-02
+dim_date,date_key,integer,Primary key yyyymmdd,20240221
+dim_date,"full_date, year, quarter, month, month_name, year_month, day_of_week, is_weekend",mixed,Calendar attributes (731 days),is_weekend 0/1
+dim_customer,customer_key,integer,Surrogate primary key,1
+dim_customer,"customer_id, customer_name, segment",text,Customer attributes,"CUST0001, Aarav Sharma, Consumer"
+dim_product,product_key,integer,Surrogate primary key,1
+dim_product,"product_id, product_name, category, sub_category, list_price",mixed,Product attributes,"P001, Redmi Note Smartphone..."
+dim_location,location_key,integer,Surrogate primary key,1
+dim_location,"state, city, region",text,"Geography; unique per (state, city)","Gujarat, Surat, West"
+fact_sales,sales_key,integer,Surrogate primary key,1
+fact_sales,"order_line_id, order_id",text,Degenerate keys from the source,"LN000001, ORD-2023-00001"
+fact_sales,order_date_key,integer,FK -> dim_date.date_key,20230101
+fact_sales,customer_key / product_key / location_key,integer,FKs -> dim_customer / dim_product / dim_location,12 / 7 / 3
+fact_sales,ship_date,date,Ship date (nullable),2023-01-05
+fact_sales,"quantity, unit_price, discount, sales, profit",numeric,Measures,see sales_clean

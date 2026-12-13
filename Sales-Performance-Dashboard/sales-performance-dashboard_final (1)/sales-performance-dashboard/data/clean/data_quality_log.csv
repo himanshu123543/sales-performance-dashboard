@@ -1,0 +1,29 @@
+issue,rule_applied,rows_affected
+Rows read from raw file (information only),No change - file read as text,9628
+Leading/trailing spaces in text fields,R1: strip() on every column,550
+"Missing region (detected in raw file, before duplicate removal)",R2: blank/'N/A' treated as missing; repaired later by R8/R10/R13/R14,145
+"Missing customer name (detected in raw file, before duplicate removal)",R2: blank/'N/A' treated as missing; repaired later by R8/R10/R13/R14,96
+"Missing sales amount (detected in raw file, before duplicate removal)",R2: blank/'N/A' treated as missing; repaired later by R8/R10/R13/R14,79
+"Missing discount (detected in raw file, before duplicate removal)",R2: blank/'N/A' treated as missing; repaired later by R8/R10/R13/R14,48
+Exact duplicate rows,"R3: keep first copy, removed copies saved to duplicates_removed.csv",170
+Duplicate order_line_id with different values,"R4: keep first, others to rejected_rows.csv",0
+Non-numeric text in unit_price,Converted with to_numeric(errors='coerce') -> missing,0
+Non-numeric text in quantity,Converted with to_numeric(errors='coerce') -> missing,0
+Non-numeric text in discount,Converted with to_numeric(errors='coerce') -> missing,0
+Non-numeric text in sales,Converted with to_numeric(errors='coerce') -> missing,0
+Non-numeric text in profit,Converted with to_numeric(errors='coerce') -> missing,0
+"Inconsistent text (case, 'Zone' suffix, 'Orissa')","R5/R6: title-case, remove ' Zone', Orissa->Odisha",1292
+Discount entered as percent (e.g. 15 instead of 0.15),R7: divide by 100 when value > 1,21
+Negative quantity,R9: absolute value (sign entry error),28
+Missing discount (after duplicate removal),"R8: derived from sales/(price*qty) when possible, else 0 (assumption)",47
+  of which could not be derived (set to 0),R8 fallback - assumption documented,2
+Negative sales amount,R10: recomputed = unit_price x quantity x (1-discount),66
+Missing sales amount (recompute),R10: recomputed = unit_price x quantity x (1-discount),76
+"Order dates in non-ISO format (dd-mm-yyyy, dd Mon yyyy, yyyy/mm/dd)",R11: parsed with explicit format list -> yyyy-mm-dd,949
+Impossible/unparseable order dates (e.g. 30-Feb),R11: recovered from another line of the same order_id when possible,24
+  of which recovered from same-order lines,R11 recovery,20
+  of which NOT recoverable -> moved to rejected_rows.csv,R11: quarantined (not silently dropped),4
+Ship date earlier than order date,R12: ship_date set to missing (not used in sales KPIs),28
+Missing region (after duplicate removal),R13: filled from state->region lookup built from valid rows,142
+Missing customer name (after duplicate removal),R14: filled from other rows of the same customer_id,95
+Rows written to cleaned file,Final count after all rules,9454

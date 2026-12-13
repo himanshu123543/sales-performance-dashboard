@@ -1,0 +1,46 @@
+product_key,product_id,product_name,category,sub_category,list_price
+1,P001,Redmi Note Smartphone,Electronics,Mobiles,14999.0
+2,P002,Samsung Galaxy M Phone,Electronics,Mobiles,17999.0
+3,P003,Realme Narzo Phone,Electronics,Mobiles,12999.0
+4,P004,boAt Rockerz Headphones,Electronics,Audio,1499.0
+5,P005,JBL Bluetooth Speaker,Electronics,Audio,3499.0
+6,P006,Noise Earbuds,Electronics,Audio,1999.0
+7,P007,Fast Charger 33W,Electronics,Accessories,799.0
+8,P008,Power Bank 20000mAh,Electronics,Accessories,1799.0
+9,P009,USB-C Cable,Electronics,Accessories,299.0
+10,P010,Men Cotton T-Shirt,Fashion,Menswear,599.0
+11,P011,Men Slim Jeans,Fashion,Menswear,1799.0
+12,P012,Men Formal Shirt,Fashion,Menswear,1299.0
+13,P013,Women Kurti,Fashion,Womenswear,999.0
+14,P014,Women Saree,Fashion,Womenswear,2499.0
+15,P015,Women Leggings,Fashion,Womenswear,499.0
+16,P016,Running Shoes,Fashion,Footwear,2499.0
+17,P017,Casual Sneakers,Fashion,Footwear,1999.0
+18,P018,Sandals,Fashion,Footwear,699.0
+19,P019,Mixer Grinder,Home & Kitchen,Appliances,3299.0
+20,P020,Electric Kettle,Home & Kitchen,Appliances,1199.0
+21,P021,Air Fryer,Home & Kitchen,Appliances,5499.0
+22,P022,Cotton Bedsheet,Home & Kitchen,Furnishing,899.0
+23,P023,Curtain Set,Home & Kitchen,Furnishing,1299.0
+24,P024,Cushion Covers,Home & Kitchen,Furnishing,499.0
+25,P025,Non-stick Pan,Home & Kitchen,Cookware,999.0
+26,P026,Pressure Cooker 5L,Home & Kitchen,Cookware,1899.0
+27,P027,Steel Lunch Box,Home & Kitchen,Cookware,599.0
+28,P028,Face Wash,Beauty & Personal Care,Skincare,249.0
+29,P029,Sunscreen SPF50,Beauty & Personal Care,Skincare,449.0
+30,P030,Moisturizer,Beauty & Personal Care,Skincare,399.0
+31,P031,Shampoo 650ml,Beauty & Personal Care,Haircare,449.0
+32,P032,Hair Oil,Beauty & Personal Care,Haircare,299.0
+33,P033,Hair Dryer,Beauty & Personal Care,Haircare,1299.0
+34,P034,Trimmer,Beauty & Personal Care,Grooming,1499.0
+35,P035,Perfume,Beauty & Personal Care,Grooming,999.0
+36,P036,Razor Kit,Beauty & Personal Care,Grooming,399.0
+37,P037,Yoga Mat,Sports & Fitness,Gym,699.0
+38,P038,Dumbbell Set 10kg,Sports & Fitness,Gym,1999.0
+39,P039,Resistance Bands,Sports & Fitness,Gym,499.0
+40,P040,Cricket Bat,Sports & Fitness,Outdoor,2299.0
+41,P041,Football,Sports & Fitness,Outdoor,899.0
+42,P042,Badminton Racket,Sports & Fitness,Outdoor,1199.0
+43,P043,Fitness Band,Sports & Fitness,Wearables,2499.0
+44,P044,Smart Watch,Sports & Fitness,Wearables,3999.0
+45,P045,Water Bottle 1L,Sports & Fitness,Wearables,349.0

@@ -1,0 +1,11 @@
+category,year,total_sales,prev_year_sales,yoy_growth_pct
+Beauty & Personal Care,2023,1045071.6,,
+Beauty & Personal Care,2024,1230178.15,1045071.6,17.71
+Electronics,2023,3642173.55,,
+Electronics,2024,4045188.3,3642173.55,11.07
+Fashion,2023,2332111.9,,
+Fashion,2024,2177311.05,2332111.9,-6.64
+Home & Kitchen,2023,2109190.55,,
+Home & Kitchen,2024,2582863.9,2109190.55,22.46
+Sports & Fitness,2023,3532507.5,,
+Sports & Fitness,2024,3682876.45,3532507.5,4.26
