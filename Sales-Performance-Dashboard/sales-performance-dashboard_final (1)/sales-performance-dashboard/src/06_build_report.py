@@ -299,6 +299,8 @@ for r in ["pandas documentation - https://pandas.pydata.org/docs/", "SQLite docu
     bullet(r)
 
 doc.add_heading("Appendix: Project files and AI usage", 1)
+para("GitHub repository: https://github.com/himanshu123543/sales-performance-dashboard")
+para("Demo video: ADD LINK HERE")
 para("Repository structure and run steps are in README.md. Key files: src/01..06, sql/queries.sql, sql/oracle/, app/streamlit_app.py, powerbi/powerbi_guide.md, tests/test_pipeline.py, reports/.")
 para("AI usage declaration: An AI assistant (Claude, by Anthropic) was used as a learning and drafting aid for the synthetic-data generator, the Python and SQL scripts, the documentation and the first draft of this report, and also for the synopsis, SRS, analysis notebook and Power BI page layout. "
      "The author, Himanshu Pal, personally built the Power BI dashboard, worked with the Oracle database, uploaded the project to GitHub, recorded the demo video, ran the pipeline and automated tests, "
