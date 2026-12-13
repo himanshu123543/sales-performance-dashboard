@@ -65,4 +65,4 @@ An AI assistant (Claude, by Anthropic) was used as a learning and drafting aid f
 
 ## Demo link
 - GitHub repository: https://github.com/himanshu123543/sales-performance-dashboard
-- Demo video: ADD LINK HERE
+- Demo video: https://youtu.be/EWwuAmXnRnU?si=YtfcIupcufk36oD5
