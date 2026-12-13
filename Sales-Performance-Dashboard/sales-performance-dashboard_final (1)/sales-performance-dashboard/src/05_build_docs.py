@@ -192,7 +192,7 @@ An AI assistant (Claude, by Anthropic) was used as a learning and drafting aid f
 
 ## Demo link
 - GitHub repository: https://github.com/himanshu123543/sales-performance-dashboard
-- Demo video: ADD LINK HERE
+- Demo video: https://youtu.be/EWwuAmXnRnU?si=YtfcIupcufk36oD5
 """
 (ROOT / "README.md").write_text(readme)
 print("docs built: data_dictionary.csv, er_diagram.png, data_quality_report.md, insights_summary.md, README.md")
