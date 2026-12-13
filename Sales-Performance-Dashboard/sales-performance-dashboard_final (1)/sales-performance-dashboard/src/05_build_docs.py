@@ -191,7 +191,7 @@ It is NOT real company data. To use a real Kaggle CSV, place it in `data/raw/` a
 An AI assistant (Claude, by Anthropic) was used as a learning and drafting aid for the data generator, Python/SQL/Oracle scripts, documentation and the first draft of the report, and also for the synopsis, SRS, analysis notebook and Power BI page layout. The author ran the pipeline and tests, built the Power BI dashboard, worked with the Oracle database, uploaded the project to GitHub, recorded the demo video, reviewed all outputs and is responsible for the work. Every number comes from generated files (`reports/kpis.json`, `data_quality_log.csv`, `test_results.csv`) or the Power BI export; nothing was invented.
 
 ## Demo link
-- GitHub repository: ADD LINK HERE
+- GitHub repository: https://github.com/himanshu123543/sales-performance-dashboard
 - Demo video: ADD LINK HERE
 """
 (ROOT / "README.md").write_text(readme)
